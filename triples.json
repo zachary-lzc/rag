@@ -1,0 +1,600 @@
+{
+  "triples": [
+    {
+      "subject": "FBA发货合单需求文档",
+      "relation": "涉及",
+      "object": "业务背景",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "FBA发货合单需求文档",
+      "relation": "涉及",
+      "object": "业务目标",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "FBA发货合单需求文档",
+      "relation": "涉及",
+      "object": "基础信息",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "FBA发货合单需求文档",
+      "relation": "涉及",
+      "object": "合单",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "FBA发货合单需求文档",
+      "relation": "涉及",
+      "object": "仓库分拨",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务背景",
+      "relation": "涉及",
+      "object": "STA免配置费单货件分仓发货",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务背景",
+      "relation": "涉及",
+      "object": "低公斤段包裹占比为主",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务背景",
+      "relation": "涉及",
+      "object": "每kg价格差3元/kg",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务背景",
+      "relation": "涉及",
+      "object": "卡派受限",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务背景",
+      "relation": "涉及",
+      "object": "美东仓高公斤段才适合采用卡派",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务目标",
+      "relation": "涉及",
+      "object": "小公斤段包裹合并成大公斤段下单",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务目标",
+      "relation": "涉及",
+      "object": "享受大公斤段价格",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务目标",
+      "relation": "涉及",
+      "object": "成本节约",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "业务目标",
+      "relation": "涉及",
+      "object": "年收益空间百万级",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "基础信息",
+      "relation": "涉及",
+      "object": "供应商物流渠道管理",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "基础信息",
+      "relation": "涉及",
+      "object": "维护供应商物流渠道的费用单价",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "基础信息",
+      "relation": "涉及",
+      "object": "发货地和目的地均使用国家二字码",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "基础信息",
+      "relation": "涉及",
+      "object": "燃油附加费&其他费用均按照单票收取",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "基础信息",
+      "relation": "涉及",
+      "object": "库位管理",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "基础信息",
+      "relation": "涉及",
+      "object": "期界面可以暂时不做，库位信息手工导入数据库",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "涉及",
+      "object": "整体业务流程",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "涉及",
+      "object": "分组合并货件",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "涉及",
+      "object": "分配物流商",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "仓库分拨",
+      "relation": "涉及",
+      "object": "箱唛分拨",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "仓库分拨",
+      "relation": "涉及",
+      "object": "确认发货",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "待分组列表",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "从领星获取未发货的发货单信息",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "查询发货单列表",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "待分组数据列表",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "根据选择的货件数据，进行分组",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "分组逻辑",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "相同的物流中心编码&相同的运输方式可以合并在组",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "每组的重量尽量满足 100Kg，但是不超过 200Kg",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分组合并货件",
+      "relation": "涉及",
+      "object": "如果货件无其他可合并的，重量不满足 100Kg 则也单独成为一组",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "已分组列表",
+      "relation": "涉及",
+      "object": "根据分组逻辑得到相应的分组信息",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "已分组列表",
+      "relation": "涉及",
+      "object": "确定好的分组，可以进行手工移除货件",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "已分组列表",
+      "relation": "涉及",
+      "object": "也可进行手工添加，待分组的货件",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "分配物流商逻辑",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "合单轮询物流商",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "根据物流渠道单价*总计费重，计算价格",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "单票重量不满足最低重量则按照最低重量计费",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "如果物流渠道有燃油附加费&其他费用，按照单票增加",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "得到整单总价",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "根据重量占比分摊到各个货件上",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "如果存在物流中心无法匹配任何物流渠道，则直接跳出该物流商",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "进行下一个物流商计算",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "如此循环计算都无法匹配物流商则物流商信息为空",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "记录各个物流商的总体价格",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "分配物流商",
+      "relation": "涉及",
+      "object": "最终选择价格最优的物流商",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "涉及",
+      "object": "状态分",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "涉及",
+      "object": "待分配合单",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "涉及",
+      "object": "已分配",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "涉及",
+      "object": "列出该合单所有能送达的物流商渠道价格",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "涉及",
+      "object": "允许重新分配，退回待分配状态",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "涉及",
+      "object": "推送领星",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "涉及",
+      "object": "更改物流商",
+      "chunk_id": 0,
+      "confidence": 1.0
+    },
+    {
+      "subject": "待分配合单",
+      "relation": "列出",
+      "object": "物流商渠道价格",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "已分配合单",
+      "relation": "允许",
+      "object": "重新分配",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "已分配合单",
+      "relation": "退回",
+      "object": "待分配状态",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "确认物流商",
+      "relation": "需要",
+      "object": "推送",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "更改物流商",
+      "relation": "需要",
+      "object": "推送",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "领星接口",
+      "relation": "更新",
+      "object": "发货单物流信息",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "装箱明细",
+      "relation": "导出",
+      "object": "合单",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "货件分拨",
+      "relation": "进入",
+      "object": "货件分拨页面",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "扫描",
+      "object": "库位条码",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "查询",
+      "object": "货件所属发货组",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "显示",
+      "object": "发货组单号",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "提示",
+      "object": "重复分拨",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "提示",
+      "object": "无效箱唛",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "列出",
+      "object": "待分拨",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "PDA",
+      "relation": "扫描",
+      "object": "箱唛",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "PDA",
+      "relation": "贴",
+      "object": "物流面单",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "查询",
+      "object": "合单信息",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "提示",
+      "object": "重复扫描",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "完成",
+      "object": "贴物流面单动作",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "完成",
+      "object": "所有箱唛扫描完成",
+      "chunk_id": 1,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "提醒",
+      "object": "重复扫描",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "给出",
+      "object": "合单信息",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "给出",
+      "object": "扫描顺序号",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "箱唛",
+      "relation": "提醒",
+      "object": "无效箱唛",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "完成",
+      "object": "系统默认",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "导出",
+      "object": "面单顺序",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "状态",
+      "object": "待发货",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "状态",
+      "object": "已发货",
+      "chunk_id": 2,
+      "confidence": 1.0
+    },
+    {
+      "subject": "合单",
+      "relation": "释放",
+      "object": "库位",
+      "chunk_id": 2,
+      "confidence": 1.0
+    }
+  ],
+  "count": 85
+}
